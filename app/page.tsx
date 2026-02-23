@@ -397,7 +397,7 @@ export default function SorryVarsha() {
                 </p>
                 <a
                   id="whatsapp-link"
-                  href="https://wa.me/919876543210?text=Hey%2C%20saw%20the%20website.%20Peace%20treaty%20accepted!%20%E2%9C%A8"
+                  href="https://wa.me/917022709062?text=Hey%2C%20saw%20the%20website.%20Peace%20treaty%20accepted!%20%E2%9C%A8"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-3 px-6 py-3 bg-[#25D366] text-white font-bold rounded-xl hover:bg-[#1db954] transition-all shadow-lg shadow-green-500/20 hover:shadow-green-500/40"
